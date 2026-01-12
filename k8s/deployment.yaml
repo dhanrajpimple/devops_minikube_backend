@@ -1,0 +1,19 @@
+apiVersion:apps/v1
+kind:Deployment
+metadata:
+    name:backend
+    spec:
+        matchLabels:
+            app:backend
+        template:
+            metadata:
+                labels:
+                    app:backend
+            spec:
+                containers:
+                - name: backend
+                  image: backend:latest
+                  imagePullPolicy:Never
+                  ports:
+                  - containerPort:5000
+                  
